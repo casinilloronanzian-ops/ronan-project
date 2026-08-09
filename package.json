@@ -1,0 +1,10 @@
+{
+  "name": "turso-user-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CRUD API for the users table, backed by Turso, deployed as Vercel serverless functions.",
+  "dependencies": {
+    "@libsql/client": "^0.14.0"
+  }
+}
